@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Logo Warung Ayam Bakar Mak'e">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d9531e"/>
+      <stop offset="1" stop-color="#8f2515"/>
+    </linearGradient>
+  </defs>
+  <circle cx="32" cy="32" r="31" fill="url(#bg)"/>
+  <!-- api -->
+  <path d="M32 7c2 6-3 8-3 13 0 3 2 5 4 5 3 0 5-3 4-6 4 3 6 7 6 11 0 8-6 13-13 13s-13-5-13-12c0-6 4-9 6-13 1 3 3 4 4 4 0-5 1-10 5-15z" fill="#ffb347" opacity=".95"/>
+  <!-- paha ayam -->
+  <path d="M26 29c5-4 13-3 15 3 2 5-2 11-8 12-4 1-8-1-9-5-1-4 0-8 2-10z" fill="#fff4e6"/>
+  <path d="M26 29c5-4 13-3 15 3 2 5-2 11-8 12-4 1-8-1-9-5-1-4 0-8 2-10z" fill="#a8431b"/>
+  <path d="M29 33l7 7M33 30l7 7" stroke="#5b210c" stroke-width="1.6" stroke-linecap="round" opacity=".75"/>
+  <path d="M27 44l-8 8" stroke="#fff4e6" stroke-width="3.4" stroke-linecap="round"/>
+  <circle cx="17.6" cy="52.8" r="2.3" fill="#fff4e6"/><circle cx="21.2" cy="54.4" r="2.3" fill="#fff4e6"/>
+</svg>

@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 460" role="img" aria-label="Ilustrasi ayam bakar dengan nasi, sambal, dan lalapan">
+  <defs>
+    <linearGradient id="ayam" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d9702a"/>
+      <stop offset="1" stop-color="#8f3512"/>
+    </linearGradient>
+    <linearGradient id="api1" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#ff7a2f"/>
+      <stop offset="1" stop-color="#ffd166"/>
+    </linearGradient>
+  </defs>
+
+  <!-- lingkaran latar -->
+  <circle cx="280" cy="225" r="205" fill="#fff" opacity=".10"/>
+  <circle cx="280" cy="225" r="150" fill="#fff" opacity=".10"/>
+
+  <!-- api di belakang (dasarnya tertutup piring) -->
+  <g transform="translate(0,52)">
+  <path d="M120 250c-12-30 12-44 8-74 24 18 34 42 26 66 10-8 16-20 14-34 22 20 24 44 10 64z" fill="url(#api1)" opacity=".9"/>
+  <path d="M400 250c12-34-10-48-4-84-26 20-34 46-26 70-10-6-14-18-12-30-22 22-22 46-6 64z" fill="url(#api1)" opacity=".85"/>
+  <path d="M265 215c-14-34 10-52 4-90 28 24 40 54 30 82 8-6 14-18 12-32 22 26 18 54 0 72z" fill="url(#api1)"/>
+  </g>
+
+  <!-- uap -->
+  <g fill="none" stroke="#fff" stroke-linecap="round" opacity=".55" stroke-width="5">
+    <path d="M225 150c-12-14 12-24 0-40"/>
+    <path d="M285 130c-12-14 12-24 0-40"/>
+    <path d="M345 150c-12-14 12-24 0-40"/>
+  </g>
+
+  <!-- bayangan piring -->
+  <ellipse cx="280" cy="392" rx="222" ry="30" fill="#000" opacity=".22"/>
+  <!-- piring -->
+  <ellipse cx="280" cy="352" rx="224" ry="70" fill="#f6e7d4"/>
+  <ellipse cx="280" cy="344" rx="224" ry="66" fill="#fffaf2"/>
+  <ellipse cx="280" cy="344" rx="178" ry="48" fill="#fff" stroke="#efd8c2" stroke-width="3"/>
+
+  <!-- nasi -->
+  <g>
+    <ellipse cx="172" cy="338" rx="70" ry="34" fill="#f5ead8"/>
+    <path d="M110 336c0-36 28-58 62-58s62 22 62 58c0 20-28 34-62 34s-62-14-62-34z" fill="#fffdf8"/>
+    <g fill="#efe3cf">
+      <ellipse cx="140" cy="318" rx="7" ry="3.5" transform="rotate(-20 140 318)"/>
+      <ellipse cx="168" cy="304" rx="7" ry="3.5" transform="rotate(15 168 304)"/>
+      <ellipse cx="196" cy="322" rx="7" ry="3.5" transform="rotate(-10 196 322)"/>
+      <ellipse cx="158" cy="334" rx="7" ry="3.5" transform="rotate(25 158 334)"/>
+      <ellipse cx="206" cy="344" rx="7" ry="3.5"/>
+    </g>
+  </g>
+
+  <!-- ayam belakang -->
+  <path d="M268 318c-6-44 42-66 88-50 40 14 52 56 20 78-26 18-100 18-108-28z" fill="url(#ayam)"/>
+  <g stroke="#4f1c08" stroke-width="5" stroke-linecap="round" opacity=".55">
+    <path d="M300 296l36 36"/><path d="M322 284l38 38"/><path d="M344 276l30 30"/>
+  </g>
+
+  <!-- ayam depan (paha) -->
+  <path d="M282 332c-10-50 40-82 96-64 46 14 58 66 18 92-30 20-104 20-114-28z" fill="url(#ayam)"/>
+  <path d="M300 300c18-16 52-22 78-8" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".28"/>
+  <g stroke="#4f1c08" stroke-width="5.5" stroke-linecap="round" opacity=".6">
+    <path d="M308 322l40 40"/><path d="M332 306l42 42"/><path d="M358 296l34 34"/>
+  </g>
+  <!-- tulang -->
+  <path d="M296 356l-52 36" stroke="#fff4e6" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="236" cy="390" r="11" fill="#fff4e6"/><circle cx="248" cy="402" r="11" fill="#fff4e6"/>
+
+  <!-- sambal -->
+  <ellipse cx="456" cy="362" rx="44" ry="16" fill="#fff"/>
+  <path d="M414 356c0 18 20 30 42 30s42-12 42-30z" fill="#f1e1cc"/>
+  <ellipse cx="456" cy="356" rx="40" ry="13" fill="#c0392b"/>
+  <ellipse cx="446" cy="353" rx="14" ry="4" fill="#e55a3e" opacity=".8"/>
+
+  <!-- lalapan -->
+  <g>
+    <ellipse cx="108" cy="372" rx="30" ry="12" fill="#3f8f4a" transform="rotate(-18 108 372)"/>
+    <ellipse cx="86" cy="356" rx="26" ry="10" fill="#57a85a" transform="rotate(-40 86 356)"/>
+    <ellipse cx="128" cy="382" rx="26" ry="9" fill="#2f7a3d" transform="rotate(10 128 382)"/>
+    <circle cx="70" cy="384" r="14" fill="#ecf5d8"/><circle cx="70" cy="384" r="9" fill="#c9e2a0"/>
+  </g>
+
+  <!-- cabai & jeruk nipis -->
+  <path d="M500 316c14 6 20 22 12 36-4-14-12-22-24-26z" fill="#d62f1b"/>
+  <path d="M488 326c-2-6 0-10 6-14" stroke="#2f7a3d" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <circle cx="404" cy="396" r="15" fill="#b8d94a"/><circle cx="404" cy="396" r="10" fill="#e4f08a"/>
+  <path d="M404 386v20M394 396h20M397 389l14 14M411 389l-14 14" stroke="#b8d94a" stroke-width="1.6"/>
+</svg>

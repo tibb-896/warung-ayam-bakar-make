@@ -1,0 +1,5 @@
+# Folder upload hanya boleh menyimpan berkas media; jangan jalankan skrip.
+Options -Indexes
+<FilesMatch "\.(php[0-9]?|phtml|phar|cgi|pl|py|sh|asp|aspx|jsp)$">
+    Require all denied
+</FilesMatch>

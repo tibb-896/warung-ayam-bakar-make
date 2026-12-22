@@ -1,0 +1,11 @@
+# Konfigurasi keamanan Apache untuk folder utama aplikasi.
+Options -Indexes
+
+<FilesMatch "^(\.env|\.gitignore|README\.md|composer\.(json|lock))$">
+    Require all denied
+</FilesMatch>
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(?:\.git|\.svn)(?:/|$) - [F,L,NC]
+</IfModule>

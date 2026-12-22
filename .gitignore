@@ -1,0 +1,15 @@
+# Environment / secrets
+.env
+.env.*
+!.env.example
+config/database.local.php
+
+# Logs and temporary files
+*.log
+/test_db.php
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
